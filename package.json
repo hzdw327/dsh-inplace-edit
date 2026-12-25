@@ -1,8 +1,8 @@
 {
   "name": "dsh-inplace-edit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": false,
-  "description": "通用原地文件修改工作法：在用户指定的现有文件上直接修改，避免未经要求生成重复副本，并在保存后核验修改结果。",
+  "description": "AI 原地修改现有文件的通用 Skill：默认保存回原路径，减少重复副本，并在修改后核验结果。",
   "type": "module",
   "exports": {
     ".": "./index.js",
@@ -15,6 +15,8 @@
     "agents",
     "icon.svg",
     "README.md",
+    "CHANGELOG.md",
+    "docs",
     "LICENSE"
   ],
   "dsh": {
@@ -44,5 +46,8 @@
   "homepage": "https://github.com/hzdw327/dsh-inplace-edit#readme",
   "bugs": {
     "url": "https://github.com/hzdw327/dsh-inplace-edit/issues"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
   }
 }

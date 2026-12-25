@@ -1,0 +1,3 @@
+display_name: In-place File Edit
+short_description: Edit existing files in place and reduce duplicate outputs
+default_prompt: Use $inplace-edit when modifying an existing file. Save to the original path unless the user explicitly requests a new file, copy, export, or backup.

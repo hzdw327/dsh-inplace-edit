@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="In-place edit">
+  <rect width="256" height="256" rx="48" fill="#17324d"/>
+  <path d="M61 57h96l38 38v104H61z" fill="#f4f7fb"/>
+  <path d="M157 57v40h38" fill="#b9d2e8"/>
+  <path d="M91 137h74M91 164h56" stroke="#17324d" stroke-width="12" stroke-linecap="round"/>
+  <path d="M74 107h40" stroke="#2fbf7f" stroke-width="14" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,3 @@
+- insert:
+    - id: inplace-edit
+      name: '@local/dsh-inplace-edit'

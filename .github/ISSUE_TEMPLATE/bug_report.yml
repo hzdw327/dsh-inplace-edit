@@ -1,0 +1,26 @@
+name: Behavior report
+description: Report a case where the in-place workflow was unclear or failed.
+title: "Behavior: "
+labels:
+  - bug
+body:
+  - type: input
+    id: file_type
+    attributes:
+      label: File type
+      placeholder: xlsx, docx, md, code, config
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt and expected result
+      description: Remove confidential content before posting.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result and verification
+    validations:
+      required: true

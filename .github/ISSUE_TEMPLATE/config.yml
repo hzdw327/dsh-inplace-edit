@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question in Discussions
+    url: https://github.com/hzdw327/dsh-inplace-edit/discussions
+    about: Ask about setup, host integrations, and real-world usage.

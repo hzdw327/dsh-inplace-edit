@@ -1,0 +1,29 @@
+name: Host integration request
+description: Suggest or document an integration with another AI agent or file tool.
+title: "Integration: "
+labels:
+  - integration
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make the Skill usable across more hosts.
+  - type: input
+    id: host
+    attributes:
+      label: Host or agent
+      placeholder: Cursor, Claude Code, another tool
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Suggested setup or observed behavior
+      description: Include the rule location, prompt, and save result when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Share paths, screenshots, or logs that do not contain private data.

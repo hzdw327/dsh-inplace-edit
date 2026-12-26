@@ -1,6 +1,6 @@
 {
   "name": "dsh-inplace-edit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": false,
   "description": "AI 原地修改现有文件的通用 Skill：默认保存回原路径，减少重复副本，并在修改后核验结果。",
   "type": "module",
